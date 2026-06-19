@@ -1,0 +1,16 @@
+venv/
+venv-win/
+
+# Terraform
+aws/terraform/.terraform/
+aws/terraform/*.tfstate
+aws/terraform/*.tfstate.*
+aws/terraform/terraform.tfvars
+aws/terraform/*.pem
+
+# SQLite (later)
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
